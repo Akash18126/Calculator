@@ -36,6 +36,7 @@ main {
   border: none;
   outline: none;
   color: white;
+  font-size: 30px;
 }
 
 .buttons-container {
